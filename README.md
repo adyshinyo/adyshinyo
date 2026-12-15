@@ -16,5 +16,6 @@ Belajar dengan membangun ulang dari nol, Python murni tanpa framework:
 - 🧠 [**build-your-own-neural-network**](https://github.com/adyshinyo/build-your-own-neural-network) — backpropagation ditulis tangan, tanpa numpy: XOR 100%, spiral 98,5%
 - 🔮 [**build-your-own-ray-tracer**](https://github.com/adyshinyo/build-your-own-ray-tracer) — ray tracer Python murni: diffuse, specular, bayangan, refleksi, PNG ditulis sendiri
 - 🐚 [**build-your-own-shell**](https://github.com/adyshinyo/build-your-own-shell) — MiniShell: tokenize, parse, pipe, redirect, builtin cd/pwd/echo/export/history
+- ⛓️ [**build-your-own-blockchain**](https://github.com/adyshinyo/build-your-own-blockchain) — MiniChain: blok, SHA-256, proof-of-work, Merkle root, deteksi tamper
 
 [![Spotify](https://img.shields.io/badge/Spotify-Selera%20Nyo%3A%20Cadas%20%26%20Galau-1DB954?logo=spotify&logoColor=white)](https://open.spotify.com/playlist/5UhGGolpG47dve9L4r6sLb)
