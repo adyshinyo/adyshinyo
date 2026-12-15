@@ -18,5 +18,6 @@ Belajar dengan membangun ulang dari nol, Python murni tanpa framework:
 - 🐚 [**build-your-own-shell**](https://github.com/adyshinyo/build-your-own-shell) — MiniShell: tokenize, parse, pipe, redirect, builtin cd/pwd/echo/export/history
 - ⛓️ [**build-your-own-blockchain**](https://github.com/adyshinyo/build-your-own-blockchain) — MiniChain: blok, SHA-256, proof-of-work, Merkle root, deteksi tamper
 - 🧊 [**build-your-own-voxel-engine**](https://github.com/adyshinyo/build-your-own-voxel-engine) — dunia kubus ala Minecraft mini: chunk, terrain prosedural, face culling, raycast DDA, render isometrik
+- 🐳 [**build-your-own-container**](https://github.com/adyshinyo/build-your-own-container) — MiniContainer: namespace unshare, layer image tar + whiteout, rencana cgroup, run/ps/stop
 
 [![Spotify](https://img.shields.io/badge/Spotify-Selera%20Nyo%3A%20Cadas%20%26%20Galau-1DB954?logo=spotify&logoColor=white)](https://open.spotify.com/playlist/5UhGGolpG47dve9L4r6sLb)
