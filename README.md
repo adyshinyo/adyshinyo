@@ -21,5 +21,6 @@ Belajar dengan membangun ulang dari nol, Python murni tanpa framework:
 - 🐳 [**build-your-own-container**](https://github.com/adyshinyo/build-your-own-container) — MiniContainer: namespace unshare, layer image tar + whiteout, rencana cgroup, run/ps/stop
 - 🔍 [**build-your-own-regex-engine**](https://github.com/adyshinyo/build-your-own-regex-engine) — MiniRegex: parser, NFA Thompson, simulasi tanpa backtracking katastrofik
 - 🛠️ [**build-your-own-compiler**](https://github.com/adyshinyo/build-your-own-compiler) — MiniCompiler: lexer, parser AST, bytecode, stack VM, fib rekursif
+- 🔎 [**build-your-own-search-engine**](https://github.com/adyshinyo/build-your-own-search-engine) — MiniSearch: inverted index, BM25 + TF-IDF, stopword Indonesia, query AND/OR/frasa
 
 [![Spotify](https://img.shields.io/badge/Spotify-Selera%20Nyo%3A%20Cadas%20%26%20Galau-1DB954?logo=spotify&logoColor=white)](https://open.spotify.com/playlist/5UhGGolpG47dve9L4r6sLb)
